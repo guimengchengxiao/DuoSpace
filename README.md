@@ -1,0 +1,1 @@
+Currently, only the Windows–Android interoperability mode has been tested. Note that the IP address on the Windows side should be a LAN IP, typically one starting with 192. The keyboard currently supports English-only input.
